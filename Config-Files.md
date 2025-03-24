@@ -330,7 +330,7 @@
 `The amount of the item to give.`  
 **-- For Command Rewards Only --**  
     - "commands": `list of strings`  
-`List of commands to execute as the reward.`
+`List of commands to execute as the reward. Use %player% to include the name of the player claiming the reward.`
 
 # Messages.json
 ### Default File
